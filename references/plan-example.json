@@ -1,0 +1,167 @@
+{
+ "out": "out.mp4",
+ "book": "Sunshine Makes the Seasons",
+ "cover": [
+  "英语原版阅读",
+  "互动课堂"
+ ],
+ "segments": [
+  {
+   "file": "segA.mov"
+  },
+  {
+   "file": "segB1.mov",
+   "join": "circle"
+  },
+  {
+   "file": "segB2.mov",
+   "join": "fade"
+  }
+ ],
+ "cards": [
+  [
+   2.0,
+   4.3,
+   "Sunshine Makes the Seasons",
+   "没有太阳，地球会怎样？"
+  ],
+  [
+   21.7,
+   23.9,
+   "橙子实验",
+   "整个地球能同时是白天吗？"
+  ]
+ ],
+ "hints": [
+  [
+   8.3,
+   9.6,
+   "点一下 Sun off，太阳熄灭了"
+  ],
+  [
+   10.0,
+   12.7,
+   "温度计一路往下掉"
+  ],
+  [
+   13.4,
+   17.4,
+   "地球冻成了冰球"
+  ],
+  [
+   25.0,
+   30.6,
+   "橙子当地球，手电筒当太阳"
+  ],
+  [
+   35.4,
+   41.4,
+   "橙子转一圈，就是地球自转一圈"
+  ],
+  [
+   46.7,
+   50.0,
+   "自转一圈 = 24 小时"
+  ]
+ ],
+ "subs": [
+  [
+   0.3,
+   1.95,
+   "Do you want to turn the sun off?",
+   "想不想把太阳关掉？"
+  ],
+  [
+   2.95,
+   4.8,
+   "Yeah! Yes!",
+   "想！"
+  ],
+  [
+   5.25,
+   7.2,
+   "Let's see. Let's turn the sun off.",
+   "来看看，我们把太阳关掉。"
+  ],
+  [
+   9.75,
+   12.25,
+   "The temperature goes down.",
+   "温度降下来了。"
+  ],
+  [
+   13.0,
+   17.3,
+   "And our Earth is like an ice ball.",
+   "我们的地球变得像一个冰球。"
+  ],
+  [
+   19.45,
+   21.05,
+   "Oh my goodness!",
+   "我的天哪！"
+  ],
+  [
+   21.7,
+   24.85,
+   "Can the whole Earth be daytime at the same time?",
+   "整个地球能同时都是白天吗？"
+  ],
+  [
+   25.55,
+   27.9,
+   "No!",
+   "不能！"
+  ],
+  [
+   28.15,
+   31.05,
+   "Half of the Earth is daytime.",
+   "有一半的地球是白天。"
+  ],
+  [
+   31.27,
+   32.6,
+   "What is this called?",
+   "这叫什么？"
+  ],
+  [
+   33.02,
+   35.1,
+   "This is called ro...",
+   "这叫……"
+  ],
+  [
+   38.05,
+   39.0,
+   "Rotation.",
+   "自转。"
+  ],
+  [
+   39.22,
+   41.3,
+   "How long does it take for one rotation?",
+   "自转一圈要多长时间？"
+  ],
+  [
+   42.47,
+   43.5,
+   "It takes...",
+   "要……"
+  ],
+  [
+   44.67,
+   46.4,
+   "Twenty-four hours.",
+   "24 小时。"
+  ],
+  [
+   46.77,
+   50.15,
+   "24 hours. Very good!",
+   "24 小时，非常好！"
+  ]
+ ],
+ "stickers": [],
+ "_stickers说明": "配图示例: [8.3, 12.5, \"sleepy_sun.gif\", 250, 520, 260]"
+}
